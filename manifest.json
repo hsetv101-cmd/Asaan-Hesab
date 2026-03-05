@@ -1,0 +1,51 @@
+{
+  "name": "آسان حساب",
+  "short_name": "آسان حساب",
+  "description": "دکاندار کا ڈیجیٹل بہی کھاتہ — ادھار، سیلز، خرچہ، رپورٹ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1FAF5A",
+  "background_color": "#FFFFFF",
+  "lang": "ur",
+  "dir": "rtl",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "ادھار",
+      "short_name": "ادھار",
+      "description": "ادھار کھاتہ کھولیں",
+      "url": "./index.html#udhar",
+      "icons": [{ "src": "icon.svg", "sizes": "any" }]
+    },
+    {
+      "name": "سیلز",
+      "short_name": "سیلز",
+      "description": "سیلز درج کریں",
+      "url": "./index.html#sales",
+      "icons": [{ "src": "icon.svg", "sizes": "any" }]
+    }
+  ]
+}
